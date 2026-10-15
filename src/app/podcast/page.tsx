@@ -5,7 +5,7 @@ import { SplitReveal, Rise } from "@/components/motion/Reveal";
 export const metadata: Metadata = {
   title: "Podcast",
   description:
-    "ByGheith, a podcast by Ahmed Gheith on marketing, building, ecommerce and the founder's journey.",
+    "ByGheith, a podcast by Ahmed Gheith on marketing, building, ecommerce and the founder's journey. Coming soon.",
 };
 
 const seasons = [
@@ -19,6 +19,7 @@ export default function PodcastPage() {
   return (
     <main>
       <PageIntro
+        badge="Coming soon"
         title="ByGheith, the podcast."
         intro="Unfiltered conversations with the founders, marketers and operators building brands in the region. One theme per season, so every run of episodes adds up to a playbook you can use."
         image="/images/shoot/call-sofa.jpg"

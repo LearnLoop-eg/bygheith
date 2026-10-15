@@ -9,6 +9,7 @@ import WorkWithMe from "@/components/home/WorkWithMe";
 import Marquee from "@/components/motion/Marquee";
 import { WordScrub, SplitReveal, ImageReveal, Rise } from "@/components/motion/Reveal";
 import { trustedBy } from "@/lib/content";
+import SoonBadge from "@/components/SoonBadge";
 
 export default function Home() {
   return (
@@ -67,6 +68,9 @@ export default function Home() {
       <section className="bg-ink-2 px-5 py-28 text-chalk sm:px-8 md:py-40">
         <div className="grid gap-12 md:grid-cols-12 md:items-end">
           <div className="md:col-span-7">
+            <Rise>
+              <SoonBadge className="mb-8" />
+            </Rise>
             <SplitReveal as="h2" className="display text-[14vw] md:text-[7.5vw]">
               ByGheith, the podcast.
             </SplitReveal>
