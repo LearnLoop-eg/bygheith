@@ -79,6 +79,7 @@ export default function HeroStage() {
         .fromTo(img, { objectPosition: "62% 22%" }, { objectPosition: "58% 6%", ease: "power2.inOut" }, 0)
         .fromTo(shade, { opacity: 0 }, { opacity: 1, ease: "none", duration: 0.5 }, 0.3)
         .to(fade, { opacity: 0, ease: "power1.inOut", duration: 0.6 }, 0.2)
+        .fromTo(photo, { "--melt": 1 }, { "--melt": 0, ease: "power1.inOut", duration: 0.6 }, 0.2)
         .fromTo(after, { autoAlpha: 0, y: 60 }, { autoAlpha: 1, y: 0, ease: "power3.out", duration: 0.4 }, 0.6);
     });
 
@@ -159,13 +160,13 @@ export default function HeroStage() {
           sizes="100vw"
           className="object-cover object-[62%_22%]"
         />
-        {/* melt: navy fades in from the left (desktop) and from top and bottom (mobile) */}
+        {/* melt: left edge is a CSS mask (globals.css); these add the top/bottom navy */}
         <div
           aria-hidden
           className="hero-fade absolute inset-0 hidden md:block"
           style={{
             background:
-              "linear-gradient(90deg, var(--ink) 0%, rgb(15 31 69 / 0.85) 14%, rgb(15 31 69 / 0.35) 36%, rgb(15 31 69 / 0) 58%), linear-gradient(to top, var(--ink) 0%, rgb(15 31 69 / 0) 22%), linear-gradient(to bottom, rgb(15 31 69 / 0.5) 0%, rgb(15 31 69 / 0) 18%)",
+              "linear-gradient(to top, var(--ink) 0%, rgb(15 31 69 / 0) 22%), linear-gradient(to bottom, rgb(15 31 69 / 0.5) 0%, rgb(15 31 69 / 0) 18%)",
           }}
         />
         <div

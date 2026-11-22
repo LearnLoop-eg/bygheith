@@ -178,3 +178,24 @@
 @media (prefers-reduced-motion: reduce) {
   .btn, .btn::before, .link-u { transition: none; }
 }
+
+/*
+ * Hero portrait melt (desktop). The photo fades into the navy with a mask
+ * instead of a navy overlay: an overlay can't fully cover the photo's edge
+ * on fractionally scaled screens, which showed as a bright vertical line.
+ * --melt goes from 1 to 0 as the portrait grows to full width on scroll.
+ */
+@media (min-width: 768px) {
+  .hero-photo {
+    --melt: 1;
+    --hero-mask: linear-gradient(
+      90deg,
+      rgb(0 0 0 / calc(1 - var(--melt))) 0%,
+      rgb(0 0 0 / calc(1 - 0.85 * var(--melt))) 14%,
+      rgb(0 0 0 / calc(1 - 0.35 * var(--melt))) 36%,
+      #000 58%
+    );
+    -webkit-mask-image: var(--hero-mask);
+    mask-image: var(--hero-mask);
+  }
+}
