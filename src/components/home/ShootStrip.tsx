@@ -61,7 +61,7 @@ export default function ShootStrip() {
   }, []);
 
   return (
-    <section ref={wrap} className="relative overflow-hidden bg-ink md:h-[100dvh]">
+    <section ref={wrap} className="relative overflow-hidden bg-chalk-2 md:h-[100dvh]">
       <div
         ref={track}
         className="flex flex-col gap-4 px-4 py-24 sm:px-6 md:h-full md:w-max md:flex-row md:items-center md:gap-[2.5vw] md:px-[6vw] md:py-0"
@@ -70,7 +70,7 @@ export default function ShootStrip() {
           <h2 className="display text-[15vw] md:text-[7.2vw]">
             On the call.
             <br />
-            <span className="text-signal">On the course.</span>
+            <span className="text-olive">On the course.</span>
           </h2>
           <p className="mt-6 max-w-[34ch] text-lg text-mute">
             The best decisions rarely happen at a desk. Mine happen between one
@@ -80,7 +80,7 @@ export default function ShootStrip() {
         {frames.map((f) => (
           <figure
             key={f.src}
-            className={`relative shrink-0 overflow-hidden rounded-[18px] bg-ink-3 ${
+            className={`relative shrink-0 overflow-hidden rounded-[18px] bg-sand ${
               f.wide ? "aspect-[3/2] md:aspect-auto md:w-[72vh]" : "aspect-[3/4] md:aspect-auto md:w-[40vh]"
             } ${f.h}`}
           >

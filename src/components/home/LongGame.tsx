@@ -85,16 +85,16 @@ export default function LongGame({ showLink = true }: { showLink?: boolean }) {
   }, []);
 
   return (
-    <section ref={root} className="relative h-[100dvh] overflow-hidden bg-ink">
+    <section ref={root} className="relative h-[100dvh] overflow-hidden bg-sand text-ink">
       <div className="lg-bg absolute inset-0">
         <Image
           src="/images/shoot/fairway-walk.jpg"
           alt=""
           fill
           sizes="100vw"
-          className="object-cover object-[50%_60%] opacity-45"
+          className="object-cover object-[50%_60%] opacity-40 mix-blend-multiply"
         />
-        <div className="absolute inset-0 bg-gradient-to-b from-ink via-ink/40 to-ink" />
+        <div className="absolute inset-0 bg-gradient-to-b from-sand via-sand/30 to-sand" />
       </div>
 
       <svg
@@ -106,7 +106,7 @@ export default function LongGame({ showLink = true }: { showLink?: boolean }) {
         <path
           d="M 40 560 C 260 -120, 720 -60, 960 520"
           fill="none"
-          stroke="rgb(242 241 236 / 0.14)"
+          stroke="rgb(27 27 27 / 0.18)"
           strokeWidth="1.5"
           strokeDasharray="4 10"
           vectorEffect="non-scaling-stroke"
@@ -122,14 +122,14 @@ export default function LongGame({ showLink = true }: { showLink?: boolean }) {
       </svg>
       <div
         aria-hidden
-        className="ball absolute left-0 top-0 z-10 -ml-2.5 -mt-2.5 size-5 rounded-full bg-chalk shadow-[0_0_0_6px_rgb(255_90_31/0.25)]"
+        className="ball absolute left-0 top-0 z-10 -ml-2.5 -mt-2.5 size-5 rounded-full bg-chalk shadow-[0_0_0_6px_rgb(199_90_43/0.3)]"
       />
 
       <div className="relative z-10 flex h-full flex-col justify-between px-5 pb-12 pt-28 sm:px-8">
         <div className="flex items-start justify-between gap-6">
           <h2 className="display text-[14vw] md:text-[8vw]">The long game.</h2>
           {showLink && (
-            <Link href="/golf" className="btn btn-line mt-2 hidden text-chalk md:inline-flex">
+            <Link href="/golf" className="btn btn-line mt-2 hidden text-ink md:inline-flex">
               More on golf <ArrowRight size={18} weight="bold" aria-hidden />
             </Link>
           )}
@@ -138,7 +138,7 @@ export default function LongGame({ showLink = true }: { showLink?: boolean }) {
           {lessons.map((l) => (
             <div key={l.title} className="lesson absolute inset-x-0 bottom-0 md:max-w-[62vw]">
               <p className="display text-[11vw] md:text-[6vw]">{l.title}</p>
-              <p className="mt-5 max-w-[46ch] text-lg text-chalk/80 md:text-xl">{l.body}</p>
+              <p className="mt-5 max-w-[46ch] text-lg text-ink/75 md:text-xl">{l.body}</p>
             </div>
           ))}
         </div>

@@ -21,7 +21,7 @@ export default function AboutPage() {
         imagePos="50% 22%"
       />
 
-      <section className="grid gap-14 bg-chalk px-5 py-24 text-ink sm:px-8 md:grid-cols-12 md:py-36">
+      <section className="grid gap-14 bg-chalk-2 px-5 py-24 text-ink sm:px-8 md:grid-cols-12 md:py-36">
         <div className="md:col-span-7">
           <WordScrub className="display-light text-[8vw] md:text-[3.4vw]">
             I&apos;m Ahmed Gheith. For over ten years I&apos;ve worked on every side of
@@ -65,8 +65,8 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="bg-ink-2 px-5 py-28 sm:px-8 md:py-40">
-        <SplitReveal as="p" className="display max-w-[15ch] text-[11vw] text-signal md:text-[6.5vw]">
+      <section className="bg-sand px-5 py-28 sm:px-8 md:py-40">
+        <SplitReveal as="p" className="display max-w-[15ch] text-[11vw] text-olive md:text-[6.5vw]">
           Marketing is a long game. I play to win it.
         </SplitReveal>
       </section>

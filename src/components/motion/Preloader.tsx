@@ -89,7 +89,7 @@ export default function Preloader() {
     <div
       ref={root}
       aria-hidden
-      className="preloader fixed inset-0 z-[70] flex flex-col justify-between bg-ink p-5 text-chalk sm:p-8"
+      className="preloader fixed inset-0 z-[70] flex flex-col justify-between bg-chalk p-5 text-ink sm:p-8"
       style={{ clipPath: "inset(0% 0% 0% 0%)" }}
     >
       <div className="label text-mute">ByGheith</div>

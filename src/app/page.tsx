@@ -17,7 +17,7 @@ export default function Home() {
       <HeroStage />
 
       {/* Manifesto: a light room, words light up with the scroll */}
-      <section className="bg-chalk px-5 py-32 text-ink sm:px-8 md:py-48">
+      <section className="bg-chalk-2 px-5 py-32 text-ink sm:px-8 md:py-48">
         <WordScrub className="display-light max-w-[22ch] text-[9vw] md:text-[5.2vw]">
           A decade building brands for others taught me how growth really works.
           Now I build my own, and I play every one of them like a long game.
@@ -65,7 +65,7 @@ export default function Home() {
       <WorkWithMe />
 
       {/* Podcast */}
-      <section className="bg-ink-2 px-5 py-28 text-chalk sm:px-8 md:py-40">
+      <section className="bg-chalk-2 px-5 py-28 text-ink sm:px-8 md:py-40">
         <div className="grid gap-12 md:grid-cols-12 md:items-end">
           <div className="md:col-span-7">
             <Rise>

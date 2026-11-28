@@ -17,7 +17,7 @@ export default function WorkPage() {
         intro="A decade on the agency, media and brand side, and now inside my own ventures. A few builds I'm proud of, with the numbers that matter."
       />
 
-      <section className="bg-chalk px-5 py-16 text-ink sm:px-8 md:py-24">
+      <section className="bg-chalk-2 px-5 py-16 text-ink sm:px-8 md:py-24">
         {caseStudies.map((c) => {
           const numbers = c.metrics.filter((m) => /\d/.test(m.value));
           return (
@@ -25,7 +25,7 @@ export default function WorkPage() {
               <article className="grid gap-8 border-t border-ink/15 py-14 md:grid-cols-12 md:gap-10 md:py-20">
                 <div className="md:col-span-7">
                   <h2 className="display text-[12vw] md:text-[5.5vw]">{c.title}</h2>
-                  <p className="mt-3 text-lg font-semibold text-[#c93f0c]">{c.tag}</p>
+                  <p className="mt-3 text-lg font-semibold text-signal">{c.tag}</p>
                   <p className="mt-8 text-2xl leading-snug md:text-3xl">{c.summary}</p>
                   <p className="measure mt-6 text-lg leading-relaxed text-ink/75">{c.detail}</p>
                 </div>

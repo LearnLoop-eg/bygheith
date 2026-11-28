@@ -56,7 +56,7 @@ export default function Nav() {
         <nav className="mx-auto flex h-20 items-center justify-between px-5 sm:px-8">
           <Link
             href="/"
-            className="pointer-events-auto flex h-11 items-center rounded-full bg-ink/75 px-5 text-chalk shadow-[0_8px_30px_-12px_rgb(0_0_0/0.4)] backdrop-blur-md"
+            className="pointer-events-auto flex h-11 items-center rounded-full bg-chalk/80 px-5 text-ink shadow-[0_8px_30px_-14px_rgb(27_27_27/0.25)] ring-1 ring-ink/10 backdrop-blur-md"
             aria-label="ByGheith home"
           >
             <span className="display text-lg leading-none tracking-[-0.02em]">
@@ -65,7 +65,7 @@ export default function Nav() {
           </Link>
 
           <div className="pointer-events-auto hidden items-center gap-2 md:flex">
-            <div className="flex h-11 items-center gap-7 rounded-full bg-ink/75 px-6 text-chalk shadow-[0_8px_30px_-12px_rgb(0_0_0/0.4)] backdrop-blur-md">
+            <div className="flex h-11 items-center gap-7 rounded-full bg-chalk/80 px-6 text-ink shadow-[0_8px_30px_-14px_rgb(27_27_27/0.25)] ring-1 ring-ink/10 backdrop-blur-md">
               {links.map((l) => {
                 const active = pathname?.startsWith(l.href);
                 return (
@@ -86,7 +86,7 @@ export default function Nav() {
           </div>
 
           <button
-            className="pointer-events-auto relative z-[56] flex h-11 items-center gap-3 rounded-full bg-chalk px-4 text-sm font-semibold text-ink md:hidden"
+            className="pointer-events-auto relative z-[56] flex h-11 items-center gap-3 rounded-full bg-chalk px-4 text-sm font-semibold text-ink ring-1 ring-ink/10 md:hidden"
             aria-expanded={open}
             aria-controls="menu-overlay"
             onClick={() => setOpen((v) => !v)}
