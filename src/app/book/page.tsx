@@ -54,7 +54,7 @@ function BookForm() {
                 className={`rounded-full px-5 py-2.5 text-[0.95rem] font-medium transition-[background-color,color,box-shadow] duration-300 active:scale-[0.97] ${
                   on
                     ? "bg-signal text-signal-ink"
-                    : "text-ink shadow-[inset_0_0_0_1.5px_var(--line)] hover:shadow-[inset_0_0_0_1.5px_var(--ink)]"
+                    : "text-chalk shadow-[inset_0_0_0_1.5px_var(--line)] hover:shadow-[inset_0_0_0_1.5px_var(--chalk)]"
                 }`}
               >
                 {o.title}
@@ -147,7 +147,7 @@ function BookForm() {
           <input type="hidden" name="company" value={form.company} />
           <input type="hidden" name="topic" value={form.topic} />
           <input type="hidden" name="message" value={form.message} />
-          <button type="submit" className="btn btn-line w-full text-ink">
+          <button type="submit" className="btn btn-line w-full text-chalk">
             <EnvelopeSimple size={20} weight="bold" aria-hidden />
             Send by email
           </button>

@@ -1,18 +1,17 @@
 @import "tailwindcss";
 
 :root {
-  /* Light, warm field: cream ivory rooms, warm beige bands, burnt orange signal,
-     olive as the second accent, matte black for type and small details only. */
-  --chalk: #f7f5ed;      /* cream ivory: the main field */
-  --chalk-2: #efe7da;    /* light beige band (tint of warm beige) */
-  --sand: #d9c9b1;       /* warm beige */
-  --olive: #556b3f;      /* olive green */
-  --ink: #1b1b1b;        /* matte black: text and minor details */
-  --line: #cdbda4;
-  --mute: #6b655b;
-  --mute-dark: #8c8578;
-  --signal: #c75a2b;     /* burnt orange */
-  --signal-ink: #f7f5ed;
+  /* BR navy field, chalk rooms, one signal orange (the tab on the collar and cap). */
+  --ink: #0f1f45;
+  --ink-2: #142854;
+  --ink-3: #1b3163;
+  --line: #2f4477;
+  --chalk: #f3f2ee;
+  --chalk-2: #e6e4dc;
+  --mute: #b0bad3;
+  --mute-dark: #95a1c2;
+  --signal: #ff5a1f;
+  --signal-ink: #0f1f45;
 
   --ease-out: cubic-bezier(0.23, 1, 0.32, 1);
   --ease-in-out: cubic-bezier(0.77, 0, 0.175, 1);
@@ -20,8 +19,8 @@
 
 @theme inline {
   --color-ink: var(--ink);
-  --color-sand: var(--sand);
-  --color-olive: var(--olive);
+  --color-ink-2: var(--ink-2);
+  --color-ink-3: var(--ink-3);
   --color-line: var(--line);
   --color-chalk: var(--chalk);
   --color-chalk-2: var(--chalk-2);
@@ -36,16 +35,16 @@
 @layer base {
   * { box-sizing: border-box; }
   html {
-    background: var(--chalk);
-    color: var(--ink);
-    scrollbar-color: var(--line) var(--chalk);
+    background: var(--ink);
+    color: var(--chalk);
+    scrollbar-color: var(--line) var(--ink);
     -webkit-text-size-adjust: 100%;
   }
   html.lenis, html.lenis body { height: auto; }
   .lenis.lenis-smooth [data-lenis-prevent] { overscroll-behavior: contain; }
   body {
-    background: var(--chalk);
-    color: var(--ink);
+    background: var(--ink);
+    color: var(--chalk);
     font-family: var(--font-geist), system-ui, sans-serif;
     -webkit-font-smoothing: antialiased;
     text-rendering: optimizeLegibility;
@@ -120,15 +119,19 @@
     position: absolute;
     inset: 0;
     z-index: -1;
-    background: var(--ink);
+    background: var(--chalk);
     transform: translateY(101%);
     border-radius: inherit;
     transition: transform 450ms var(--ease-out);
   }
   .btn-chalk::before { background: var(--signal); }
+  .btn-line::before { background: var(--chalk); }
+  .btn-on-light::before { background: var(--ink); }
   @media (hover: hover) and (pointer: fine) {
     .btn:hover::before { transform: translateY(0); }
-    .btn:hover { color: var(--chalk); }
+    .btn-line:hover { color: var(--ink); }
+    .btn-on-light:hover { color: var(--chalk); }
+    .btn-signal:hover { color: var(--ink); }
   }
 
   .link-u {
@@ -143,7 +146,7 @@
   .field {
     width: 100%;
     background: transparent;
-    color: var(--ink);
+    color: var(--chalk);
     border: 0;
     border-bottom: 1.5px solid var(--line);
     padding: 0.9rem 0;
@@ -154,8 +157,8 @@
   }
   .field::placeholder { color: var(--mute-dark); }
   .field:focus { border-color: var(--signal); }
-  .field-light { color: var(--ink); border-color: rgb(27 27 27 / 0.25); }
-  .field-light::placeholder { color: rgb(27 27 27 / 0.5); }
+  .field-light { color: var(--ink); border-color: rgb(15 31 69 / 0.25); }
+  .field-light::placeholder { color: rgb(15 31 69 / 0.5); }
 
   /* film grain, fixed, never on scrolling layers */
   .grain {
@@ -163,7 +166,7 @@
     inset: 0;
     z-index: 60;
     pointer-events: none;
-    opacity: 0.035;
+    opacity: 0.05;
     background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
   }
 }
@@ -177,8 +180,8 @@
 }
 
 /*
- * Hero portrait melt (desktop). The photo fades into the cream with a mask
- * instead of an overlay: an overlay can't fully cover the photo's edge
+ * Hero portrait melt (desktop). The photo fades into the navy with a mask
+ * instead of a navy overlay: an overlay can't fully cover the photo's edge
  * on fractionally scaled screens, which showed as a bright vertical line.
  * --melt goes from 1 to 0 as the portrait grows to full width on scroll.
  */

@@ -45,7 +45,7 @@ export default function PodcastPage() {
         </ol>
       </section>
 
-      <section className="bg-chalk-2 px-5 py-28 text-ink sm:px-8 md:py-40">
+      <section className="bg-chalk px-5 py-28 text-ink sm:px-8 md:py-40">
         <div className="grid gap-12 md:grid-cols-12 md:items-end">
           <SplitReveal as="h2" className="display text-[14vw] md:col-span-7 md:text-[7vw]">
             Be first to hear season one.

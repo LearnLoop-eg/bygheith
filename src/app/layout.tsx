@@ -22,7 +22,7 @@ const geist = localFont({
 });
 
 export const viewport: Viewport = {
-  themeColor: "#f7f5ed",
+  themeColor: "#0f1f45",
 };
 
 export const metadata: Metadata = {

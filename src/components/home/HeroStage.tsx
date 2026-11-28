@@ -118,7 +118,7 @@ export default function HeroStage() {
   return (
     <section
       ref={root}
-      className="relative overflow-hidden bg-chalk md:h-[100dvh]"
+      className="relative overflow-hidden bg-ink md:h-[100dvh]"
       aria-label="Ahmed Gheith"
     >
       {/* Name + intro, left */}
@@ -131,7 +131,7 @@ export default function HeroStage() {
         </h1>
 
         <div className="hero-tail mt-8 flex flex-col gap-7 md:mt-12">
-          <p className="max-w-[36ch] text-lg leading-snug text-ink/80 md:text-xl">
+          <p className="max-w-[36ch] text-lg leading-snug text-chalk/90 md:text-xl">
             Marketing &amp; ecommerce consultant. Partner at Beyond Reason. Leading
             marketing at Core Livings, Mountain View.
           </p>
@@ -142,7 +142,7 @@ export default function HeroStage() {
               </Link>
             </Magnetic>
             <Magnetic>
-              <Link href="/ventures" className="btn btn-line text-ink">
+              <Link href="/ventures" className="btn btn-line text-chalk">
                 See what I&apos;m building
               </Link>
             </Magnetic>
@@ -150,7 +150,7 @@ export default function HeroStage() {
         </div>
       </div>
 
-      {/* Portrait: bleeds off the right edge and melts into the cream on the left */}
+      {/* Portrait: bleeds off the right edge and melts into the navy on the left */}
       <div className="hero-photo relative z-0 mt-8 aspect-[4/5] overflow-hidden md:absolute md:inset-y-0 md:right-0 md:mt-0 md:aspect-auto md:w-[58vw]">
         <Image
           src="/images/shoot/club-shoulder.jpg"
@@ -166,7 +166,7 @@ export default function HeroStage() {
           className="hero-fade absolute inset-0 hidden md:block"
           style={{
             background:
-              "linear-gradient(to top, var(--chalk) 0%, rgb(247 245 237 / 0) 22%), linear-gradient(to bottom, rgb(247 245 237 / 0.55) 0%, rgb(247 245 237 / 0) 18%)",
+              "linear-gradient(to top, var(--ink) 0%, rgb(15 31 69 / 0) 22%), linear-gradient(to bottom, rgb(15 31 69 / 0.5) 0%, rgb(15 31 69 / 0) 18%)",
           }}
         />
         <div
@@ -174,7 +174,7 @@ export default function HeroStage() {
           className="absolute inset-0 md:hidden"
           style={{
             background:
-              "linear-gradient(to bottom, var(--chalk) 0%, rgb(247 245 237 / 0) 25%), linear-gradient(to top, var(--chalk) 0%, rgb(247 245 237 / 0) 25%)",
+              "linear-gradient(to bottom, var(--ink) 0%, rgb(15 31 69 / 0) 25%), linear-gradient(to top, var(--ink) 0%, rgb(15 31 69 / 0) 25%)",
           }}
         />
         <div
@@ -182,14 +182,14 @@ export default function HeroStage() {
           className="hero-shade absolute inset-0 hidden opacity-0 md:block"
           style={{
             background:
-              "linear-gradient(90deg, rgb(247 245 237 / 0.88), rgb(247 245 237 / 0.25) 55%, rgb(247 245 237 / 0) 75%), linear-gradient(to top, rgb(247 245 237 / 0.7), transparent 40%)",
+              "linear-gradient(90deg, rgb(15 31 69 / 0.75), rgb(15 31 69 / 0.1) 55%, rgb(15 31 69 / 0) 75%), linear-gradient(to top, rgb(15 31 69 / 0.55), transparent 40%)",
           }}
         />
       </div>
 
       {/* Lands once the portrait fills the screen (desktop) */}
       <div className="hero-after pointer-events-none invisible absolute inset-y-0 left-0 z-20 hidden items-end px-8 pb-14 md:flex">
-        <p className="display max-w-[12ch] text-[6vw] leading-[0.95] text-ink">
+        <p className="display max-w-[12ch] text-[6vw] leading-[0.95] text-chalk">
           Brand. Ecommerce. Performance. Played like golf.
         </p>
       </div>

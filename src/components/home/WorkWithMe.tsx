@@ -6,8 +6,8 @@ import { offers } from "@/lib/content";
 /** Consultations: three ways to work together, as big hover rows. */
 export default function WorkWithMe({ light = true }: { light?: boolean }) {
   const t = light
-    ? { bg: "bg-chalk text-ink", sub: "text-ink/75", line: "border-ink/15", hover: "md:hover:bg-olive md:hover:text-chalk" }
-    : { bg: "bg-chalk-2 text-ink", sub: "text-mute", line: "border-ink/15", hover: "md:hover:bg-olive md:hover:text-chalk" };
+    ? { bg: "bg-chalk text-ink", sub: "text-ink/75", line: "border-ink/15", hover: "md:hover:bg-ink md:hover:text-chalk" }
+    : { bg: "bg-ink text-chalk", sub: "text-mute", line: "border-line", hover: "md:hover:bg-chalk md:hover:text-ink" };
   return (
     <section className={`px-5 py-28 sm:px-8 md:py-40 ${t.bg}`}>
       <div className="grid gap-8 md:grid-cols-12 md:items-end">
