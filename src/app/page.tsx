@@ -48,10 +48,10 @@ export default function Home() {
       </section>
 
       {/* Where the decade was spent */}
-      <section className="bg-signal py-8 text-signal-ink md:py-12" aria-label="Career">
+      <section className="border-y border-line bg-ink-2 py-8 text-chalk md:py-12" aria-label="Career">
         <Marquee
           items={trustedBy}
-          dotClass="bg-signal-ink"
+          dotClass="bg-chalk/40"
           className="display text-[13vw] leading-none md:text-[7.5vw]"
         />
       </section>

@@ -66,7 +66,7 @@ export default function AboutPage() {
       </section>
 
       <section className="bg-ink-2 px-5 py-28 sm:px-8 md:py-40">
-        <SplitReveal as="p" className="display max-w-[15ch] text-[11vw] text-signal md:text-[6.5vw]">
+        <SplitReveal as="p" className="display max-w-[15ch] text-[11vw] text-chalk md:text-[6.5vw]">
           Marketing is a long game. I play to win it.
         </SplitReveal>
       </section>

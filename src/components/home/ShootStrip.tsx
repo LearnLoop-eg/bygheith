@@ -70,7 +70,7 @@ export default function ShootStrip() {
           <h2 className="display text-[15vw] md:text-[7.2vw]">
             On the call.
             <br />
-            <span className="text-signal">On the course.</span>
+            <span className="text-mute">On the course.</span>
           </h2>
           <p className="mt-6 max-w-[34ch] text-lg text-mute">
             The best decisions rarely happen at a desk. Mine happen between one

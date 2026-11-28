@@ -107,7 +107,7 @@ export default function Nav() {
       <div
         ref={overlay}
         id="menu-overlay"
-        className="fixed inset-0 z-[55] hidden flex-col justify-between bg-signal px-5 pb-8 pt-28 text-signal-ink sm:px-8"
+        className="fixed inset-0 z-[55] hidden flex-col justify-between bg-ink-2 px-5 pb-8 pt-28 text-chalk sm:px-8"
         style={{ clipPath: "inset(0% 0% 100% 0%)" }}
       >
         <ul className="space-y-1">
