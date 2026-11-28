@@ -51,7 +51,7 @@ export default function Home() {
       <section className="border-y border-line bg-ink-2 py-8 text-chalk md:py-12" aria-label="Career">
         <Marquee
           items={trustedBy}
-          dotClass="bg-chalk/40"
+          dotClass="bg-signal"
           className="display text-[13vw] leading-none md:text-[7.5vw]"
         />
       </section>
@@ -84,7 +84,7 @@ export default function Home() {
           </div>
           <Rise className="md:col-span-5">
             <form action="https://formspree.io/f/xeebkabg" method="POST">
-              <label htmlFor="home-email" className="label text-mute">
+              <label htmlFor="home-email" className="label text-signal">
                 Hear season one first
               </label>
               <div className="mt-2 flex items-end gap-4">

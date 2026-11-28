@@ -33,7 +33,7 @@ export default function PodcastPage() {
             <li key={s.theme}>
               <Rise>
                 <div className="group grid gap-4 border-t border-line py-10 md:grid-cols-12 md:items-baseline md:py-14">
-                  <p className="display num text-mute md:col-span-2 md:text-5xl">S{i + 1}</p>
+                  <p className="display num text-signal md:col-span-2 md:text-5xl">S{i + 1}</p>
                   <p className="display text-[16vw] transition-transform duration-700 ease-[cubic-bezier(0.23,1,0.32,1)] md:col-span-6 md:text-[8vw] md:group-hover:translate-x-4">
                     {s.theme}
                   </p>

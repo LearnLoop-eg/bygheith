@@ -22,7 +22,7 @@ export default function Footer() {
   return (
     <footer className="relative overflow-hidden bg-ink-2 text-chalk">
       <div className="px-5 pb-10 pt-28 sm:px-8 md:pt-40">
-        <SplitReveal as="p" className="label text-mute">
+        <SplitReveal as="p" className="label text-signal">
           Building something worth talking about?
         </SplitReveal>
         <div className="mt-6 flex flex-col gap-10 md:flex-row md:items-end md:justify-between">

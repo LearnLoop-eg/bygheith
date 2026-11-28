@@ -44,7 +44,7 @@ export default function VenturesSpread({ header = true }: { header?: boolean }) 
             </ImageReveal>
 
             <div className={`md:col-span-6 ${i % 2 ? "md:order-1 md:col-start-1" : "md:col-start-7"}`}>
-              <p className="label text-ink/70">{s.role}</p>
+              <p className="label text-[#c93f0c]">{s.role}</p>
               <SplitReveal as="h3" className="display mt-4 text-[13vw] md:text-[6.5vw]">
                 {s.name}
               </SplitReveal>

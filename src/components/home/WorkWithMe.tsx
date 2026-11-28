@@ -33,7 +33,7 @@ export default function WorkWithMe({ light = true }: { light?: boolean }) {
                 <span className="display text-[11vw] md:col-span-6 md:text-[4.6vw]">{o.title}</span>
                 <span className="text-lg leading-relaxed opacity-80 md:col-span-5">{o.body}</span>
                 <span className="md:col-span-1 md:justify-self-end">
-                  <span className="grid size-14 place-items-center rounded-full shadow-[inset_0_0_0_1.5px_currentColor] transition-transform duration-500 group-hover:rotate-45">
+                  <span className="grid size-14 place-items-center rounded-full text-signal shadow-[inset_0_0_0_1.5px_var(--signal)] transition-transform duration-500 group-hover:rotate-45">
                     <ArrowUpRight size={24} weight="bold" aria-hidden />
                   </span>
                 </span>
